@@ -1,2 +1,2 @@
 streamlit
-agentspan==0.2.1
+agentspan
